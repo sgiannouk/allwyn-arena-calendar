@@ -24,6 +24,7 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else "allwyn-arena.ics"
 # Reminders before kick-off: (minutes before, text)
 ALARMS = [
     (24 * 60, "Match at Allwyn Arena tomorrow - plan your parking"),
+    (6 * 60, "Match at Allwyn Arena in 6 hours - plan your parking"),
     (4 * 60, "Match at Allwyn Arena in 4 hours - streets will fill up soon"),
 ]
 

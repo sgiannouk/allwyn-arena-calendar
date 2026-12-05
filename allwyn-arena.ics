@@ -28,6 +28,12 @@ TRIGGER:-PT1440M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - OFI Crete (6-7)
+TRIGGER:-PT360M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena in 4 hours - streets will fill up soon: A
  EK Athens - OFI Crete (6-7)
 TRIGGER:-PT240M
@@ -49,6 +55,12 @@ ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena tomorrow - plan your parking: AEK Athens 
  - Iraklis (4-0)
 TRIGGER:-PT1440M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - Iraklis (4-0)
+TRIGGER:-PT360M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -77,6 +89,12 @@ TRIGGER:-PT1440M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - Levski Sofia (4-0)
+TRIGGER:-PT360M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena in 4 hours - streets will fill up soon: A
  EK Athens - Levski Sofia (4-0)
 TRIGGER:-PT240M
@@ -98,6 +116,12 @@ ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena tomorrow - plan your parking: AEK Athens 
  - Aris Thessaloniki (5-0)
 TRIGGER:-PT1440M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - Aris Thessaloniki (5-0)
+TRIGGER:-PT360M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -125,6 +149,12 @@ TRIGGER:-PT1440M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - LASK (1-0)
+TRIGGER:-PT360M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena in 4 hours - streets will fill up soon: A
  EK Athens - LASK (1-0)
 TRIGGER:-PT240M
@@ -146,6 +176,12 @@ ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena tomorrow - plan your parking: AEK Athens 
  - Panserraikos FC (8-1)
 TRIGGER:-PT1440M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - Panserraikos FC (8-1)
+TRIGGER:-PT360M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -173,6 +209,12 @@ TRIGGER:-PT1440M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - OFI Crete (3-0)
+TRIGGER:-PT360M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena in 4 hours - streets will fill up soon: A
  EK Athens - OFI Crete (3-0)
 TRIGGER:-PT240M
@@ -194,6 +236,12 @@ ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena tomorrow - plan your parking: AEK Athens 
  - Panetolikos (5-0)
 TRIGGER:-PT1440M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - Panetolikos (5-0)
+TRIGGER:-PT360M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -221,6 +269,12 @@ TRIGGER:-PT1440M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - Real Madrid (2-3)
+TRIGGER:-PT360M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena in 4 hours - streets will fill up soon: A
  EK Athens - Real Madrid (2-3)
 TRIGGER:-PT240M
@@ -242,6 +296,12 @@ ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena tomorrow - plan your parking: AEK Athens 
  - Levadiakos (2-1)
 TRIGGER:-PT1440M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - Levadiakos (2-1)
+TRIGGER:-PT360M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -269,6 +329,12 @@ TRIGGER:-PT1440M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - PAOK Thessaloniki (3-2)
+TRIGGER:-PT360M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena in 4 hours - streets will fill up soon: A
  EK Athens - PAOK Thessaloniki (3-2)
 TRIGGER:-PT240M
@@ -290,6 +356,12 @@ ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena tomorrow - plan your parking: AEK Athens 
  - Asteras Tripolis (1-0)
 TRIGGER:-PT1440M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - Asteras Tripolis (1-0)
+TRIGGER:-PT360M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -317,6 +389,12 @@ TRIGGER:-PT1440M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - Galatasaray
+TRIGGER:-PT360M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena in 4 hours - streets will fill up soon: A
  EK Athens - Galatasaray
 TRIGGER:-PT240M
@@ -341,6 +419,12 @@ TRIGGER:-PT1440M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - NFC Volos
+TRIGGER:-PT360M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena in 4 hours - streets will fill up soon: A
  EK Athens - NFC Volos
 TRIGGER:-PT240M
@@ -362,6 +446,12 @@ ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena tomorrow - plan your parking: AEK Athens 
  - Atromitos
 TRIGGER:-PT1440M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - Atromitos
+TRIGGER:-PT360M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -390,6 +480,12 @@ TRIGGER:-PT1440M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - Aris Thessaloniki FC/Niki Volou
+TRIGGER:-PT360M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena in 4 hours - streets will fill up soon: A
  EK Athens - Aris Thessaloniki FC/Niki Volou
 TRIGGER:-PT240M
@@ -411,6 +507,12 @@ ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena tomorrow - plan your parking: AEK Athens 
  - Kalamata
 TRIGGER:-PT1440M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - Kalamata
+TRIGGER:-PT360M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -438,6 +540,12 @@ TRIGGER:-PT1440M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - Roma
+TRIGGER:-PT360M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena in 4 hours - streets will fill up soon: A
  EK Athens - Roma
 TRIGGER:-PT240M
@@ -459,6 +567,12 @@ ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena tomorrow - plan your parking: AEK Athens 
  - Kifisia FC
 TRIGGER:-PT1440M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - Kifisia FC
+TRIGGER:-PT360M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -486,6 +600,12 @@ TRIGGER:-PT1440M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - Asteras Tripolis
+TRIGGER:-PT360M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena in 4 hours - streets will fill up soon: A
  EK Athens - Asteras Tripolis
 TRIGGER:-PT240M
@@ -510,6 +630,12 @@ TRIGGER:-PT1440M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - Olympiacos
+TRIGGER:-PT360M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena in 4 hours - streets will fill up soon: A
  EK Athens - Olympiacos
 TRIGGER:-PT240M
@@ -531,6 +657,12 @@ ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena tomorrow - plan your parking: AEK Athens 
  - Panathinaikos
 TRIGGER:-PT1440M
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
+ s - Panathinaikos
+TRIGGER:-PT360M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
