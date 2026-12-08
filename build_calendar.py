@@ -126,6 +126,12 @@ def main():
             over = datetime.now(timezone.utc) > kickoff + timedelta(hours=3)
             label = "Final score" if over else "Score (match in progress)"
             score = f"{label}: {m[1]} {m[3]} - {m[4]} {m[2]}"
+            h, a = int(m[3]), int(m[4])
+            ahead = m[1] if h > a else m[2] if a > h else None
+            if over:
+                score += f"\nWinner: {ahead}" if ahead else "\nResult: Draw"
+            else:
+                score += f"\nLeading: {ahead}" if ahead else "\nCurrently level"
         desc = "\n".join(x for x in [
             score,
             competition,
