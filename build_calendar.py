@@ -7,6 +7,7 @@ Usage: python3 build_calendar.py [output.ics]
 import re
 import sys
 import urllib.request
+from datetime import datetime, timedelta, timezone
 
 # FotMob team ids whose fixtures might be played at the stadium.
 TEAMS = {
@@ -116,7 +117,17 @@ def main():
         desc_raw = raw(ev.get("DESCRIPTION", ""))
         competition = desc_raw.split("\n")[-1] if "\n" in desc_raw else ""
         title = f"⚽ {summary}" + (" (venue TBC)" if tbc else "")
+        # FotMob appends "(home-away)" to the title once a match has a score.
+        m = re.fullmatch(r"(.+?) - (.+?) \((\d+)-(\d+)\)", summary)
+        score = ""
+        if m:
+            kickoff = datetime.strptime(ev["DTSTART"], "%Y%m%dT%H%M%SZ").replace(tzinfo=timezone.utc)
+            # Allow for extra time and penalties before calling a score final.
+            over = datetime.now(timezone.utc) > kickoff + timedelta(hours=3)
+            label = "Final score" if over else "Score (match in progress)"
+            score = f"{label}: {m[1]} {m[3]} - {m[4]} {m[2]}"
         desc = "\n".join(x for x in [
+            score,
             competition,
             "Venue not confirmed yet - AEK home game, very likely at Allwyn Arena." if tbc else "",
             f"https://www.fotmob.com/match/{match_id}",
