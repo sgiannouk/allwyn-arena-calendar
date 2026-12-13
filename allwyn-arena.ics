@@ -417,28 +417,29 @@ UID:5943316@allwyn-arena-calendar
 DTSTAMP:20261213T170000Z
 DTSTART:20261213T170000Z
 DTEND:20261213T190000Z
-SUMMARY:⚽ AEK Athens - NFC Volos
+SUMMARY:⚽ AEK Athens - NFC Volos (4-0)
 LOCATION:Allwyn Arena\, Fokon 11\, Nea Filadelfeia\, Athens
-DESCRIPTION:Super League\nhttps://www.fotmob.com/match/5943316
+DESCRIPTION:Score (match in progress): AEK Athens 4 - 0 NFC Volos\nLeading:
+  AEK Athens\nSuper League\nhttps://www.fotmob.com/match/5943316
 URL:https://www.fotmob.com/match/5943316
 TRANSP:TRANSPARENT
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena tomorrow - plan your parking: AEK Athens 
- - NFC Volos
+ - NFC Volos (4-0)
 TRIGGER:-PT1440M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
- s - NFC Volos
+ s - NFC Volos (4-0)
 TRIGGER:-PT360M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena in 4 hours - streets will fill up soon: A
- EK Athens - NFC Volos
+ EK Athens - NFC Volos (4-0)
 TRIGGER:-PT240M
 END:VALARM
 END:VEVENT
