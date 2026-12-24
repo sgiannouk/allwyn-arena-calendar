@@ -478,7 +478,7 @@ UID:6842755@allwyn-arena-calendar
 DTSTAMP:20270112T160000Z
 DTSTART:20270112T160000Z
 DTEND:20270112T180000Z
-SUMMARY:⚽ AEK Athens - Aris Thessaloniki FC/Niki Volou (venue TBC)
+SUMMARY:⚽ AEK Athens - Aris Thessaloniki (venue TBC)
 LOCATION:Allwyn Arena\, Fokon 11\, Nea Filadelfeia\, Athens
 DESCRIPTION:Cup\nVenue not confirmed yet - AEK home game\, very likely at A
  llwyn Arena.\nhttps://www.fotmob.com/match/6842755
@@ -488,19 +488,19 @@ STATUS:TENTATIVE
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena tomorrow - plan your parking: AEK Athens 
- - Aris Thessaloniki FC/Niki Volou
+ - Aris Thessaloniki
 TRIGGER:-PT1440M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena in 6 hours - plan your parking: AEK Athen
- s - Aris Thessaloniki FC/Niki Volou
+ s - Aris Thessaloniki
 TRIGGER:-PT360M
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena in 4 hours - streets will fill up soon: A
- EK Athens - Aris Thessaloniki FC/Niki Volou
+ EK Athens - Aris Thessaloniki
 TRIGGER:-PT240M
 END:VALARM
 END:VEVENT
