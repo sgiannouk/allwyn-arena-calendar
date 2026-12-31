@@ -478,13 +478,12 @@ UID:6842755@allwyn-arena-calendar
 DTSTAMP:20270113T153000Z
 DTSTART:20270113T153000Z
 DTEND:20270113T173000Z
-SUMMARY:⚽ AEK Athens - Aris Thessaloniki (venue TBC)
+SUMMARY:⚽ AEK Athens - Aris Thessaloniki
 LOCATION:Allwyn Arena\, Fokon 11\, Nea Filadelfeia\, Athens
-DESCRIPTION:Cup\nVenue not confirmed yet - AEK home game\, very likely at A
- llwyn Arena.\nhttps://www.fotmob.com/match/6842755
+DESCRIPTION:Cup\nhttps://www.fotmob.com/match/6842755
 URL:https://www.fotmob.com/match/6842755
 TRANSP:TRANSPARENT
-STATUS:TENTATIVE
+STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Match at Allwyn Arena tomorrow - plan your parking: AEK Athens 
